@@ -1,5 +1,5 @@
 === New Export ===
-Contributors: yourname
+Contributors: SolverWp
 Tags: export, backup, xml, content, migration
 Requires at least: 5.0
 Tested up to: 6.4
